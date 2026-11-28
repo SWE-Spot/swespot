@@ -1,9 +1,5 @@
 # 🔎 SWE-Spot
 
-<p align="center">
-    <a href="https://huggingface.co/swespot/"><img src="https://img.shields.io/badge/🤗%20Hugging%20Face-swespot-%23ff8811.svg?style=for-the-badge">
-</p>
-
 ## Evaluation
 
 Environment Setup:
